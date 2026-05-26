@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>No @all - Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>No @all</h1>
+
+    <section>
+      <h2>Muted Channel Patterns</h2>
+      <p class="description">
+        Add URL patterns to block @all notifications in those channels.
+        Use regex patterns (e.g., <code>chat.google.com/u/0/space/AAAA.*</code>)
+        or simple text matching (e.g., <code>/engineering</code>).
+      </p>
+
+      <div class="pattern-list" id="patternList">
+        <!-- Patterns will be added here -->
+      </div>
+
+      <div class="add-pattern">
+        <input
+          type="text"
+          id="newPattern"
+          placeholder="Enter URL pattern or regex"
+          class="pattern-input"
+        >
+        <button id="addBtn" class="btn btn-primary">Add Pattern</button>
+      </div>
+    </section>
+
+    <section>
+      <h3>Examples:</h3>
+      <ul class="examples">
+        <li><code>/engineering</code> - Matches channels with '/engineering' in the URL</li>
+        <li><code>random|off-topic</code> - Matches channels with 'random' OR 'off-topic'</li>
+        <li><code>chat.google.com/u/0/space/AAAA.*</code> - Matches specific space patterns</li>
+      </ul>
+    </section>
+
+    <div class="status" id="status"></div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
